@@ -40,3 +40,6 @@ touch Makefile
     - `UnitTests/`: Dentro da pasta UnitTests, criar o `Info.plist` com as infos básicas de um projeto no XCode.
     - `UITests/`: Dentro da pasta UITests, criar o `Info.plist` com as infos básicas de um projeto no XCode.
 - Criar o `Podfile` com a estrutura base dos targets.
+
+## Finalizando o setup
+- Rodar o comando `make setup`.

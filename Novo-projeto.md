@@ -1,6 +1,6 @@
 Esse projeto vai utilizar a API do The Movie Database. Para saber mais, clique [aqui](https://developers.themoviedb.org/3/getting-started/introduction).
 
-## O que é necessário ter no mac antes de iniciar a criação do projeto?
+## Antes de iniciar
 
 - [Homebrew](https://brew.sh/): Gerenciador de dependencias do mac.
 - [Mint](https://github.com/yonaskolb/Mint): Gerenciador de dependencias auxiliar ao homebrew que possibilita adicionar versões locais das dependencias para diferentes projetos.

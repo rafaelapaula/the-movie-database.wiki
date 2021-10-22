@@ -26,4 +26,12 @@ touch Gemfile
 ````
 bundle install
 ````
-- Criar o `Mintfile` para adicionar o xcodegem.
+- Criar o `Mintfile` para adicionar o xcodegen.
+````
+touch Mintfile
+````
+- Criar um `Makefile` para concentrar os comandos para o setup do projeto.
+````
+touch Makefile
+````
+- Criar o `project.yml` para configurar o [xcodegen](https://github.com/yonaskolb/XcodeGen).

@@ -35,3 +35,8 @@ touch Mintfile
 touch Makefile
 ````
 - Criar o `project.yml` para configurar o [xcodegen](https://github.com/yonaskolb/XcodeGen).
+- Criar as pastas:
+    - `App/`: Dentro da pasta App, criar o `Info.plist` com as infos básicas de um projeto no XCode.
+    - `UnitTests/`: Dentro da pasta UnitTests, criar o `Info.plist` com as infos básicas de um projeto no XCode.
+    - `UITests/`: Dentro da pasta UITests, criar o `Info.plist` com as infos básicas de um projeto no XCode.
+- Criar o `Podfile` com a estrutura base dos targets.

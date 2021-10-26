@@ -41,5 +41,5 @@ touch Makefile
     - `UITests/`: Dentro da pasta UITests, criar o `Info.plist` com as infos básicas de um projeto no XCode.
 - Criar o `Podfile` com a estrutura base dos targets.
 
-## Finalizando o setup
+## Finalizando a configuração
 - Rodar o comando `make setup`. Com isso, serão instaladas as dependências e o projeto será criado.

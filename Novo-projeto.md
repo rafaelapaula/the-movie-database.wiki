@@ -43,3 +43,4 @@ touch Makefile
 
 ## Finalizando a configuração
 - Rodar o comando `make setup`. Com isso, serão instaladas as dependências e o projeto será criado.
+- A criação do projeto está representada nesse [pull request](https://github.com/rafaelapaula/good-practices-ios/pull/1)

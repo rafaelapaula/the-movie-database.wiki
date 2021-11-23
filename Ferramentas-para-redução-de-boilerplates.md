@@ -12,4 +12,6 @@ Para que os Mocks sejam atualizados e recriados a cada build, são necessários 
 - Criar o arquivo `AutoMockable.stencil`. Para mais informações sobre o que existe no arquivo, clique [aqui](https://merowing.info/Sourcery/mocks.html). Nesse projeto, foi ciado no caminho `Templates/AutoMockable/`.
 - Na mesma pasta, criar o arquivo `AutoMockable.swift` com um protocolo com o mesmo nome, pois o compilador precisa entender que o `AutoMockable` é um protocolo que pode ser herdado. Caso esse protocolo não exista, o projeto não será compilado e a mágica não vai acontecer.
 - No `Makefile`, adicionar mais um step na task `generate_files`: `touch Generated/AutoMockable.generated.swift`. Esse arquivo será reescrito toda a vez que o projeto for compilado. Basicamente é o output de código que foi automatizado. Por exemplo, caso algum novo protocolo herde o `AutoMockable`, o mock desse protocolo será gerado nesse novo arquivo.
-- Também é necessário fazer uma alteração no `project.yml`. No target do TheMovieDatabase, é preciso adicionar aos sources essa nova pasta. Porém, os arquivos `.stencil` não podem ser considerados.
+- Também é necessário fazer algumas alterações no `project.yml`. 
+  - No target do TheMovieDatabase, é preciso adicionar aos `sources` essa nova pasta. Porém, os arquivos `.stencil` não podem ser considerados.
+  - Adicionar aos `preBuildScripts` o comando que cria os mocks baseado no código stencil.

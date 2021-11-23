@@ -15,3 +15,5 @@ Para que os Mocks sejam atualizados e recriados a cada build, são necessários 
 - Também é necessário fazer algumas alterações no `project.yml`. 
   - No target do TheMovieDatabase, é preciso adicionar aos `sources` essa nova pasta. Porém, os arquivos `.stencil` não podem ser considerados.
   - Adicionar aos `preBuildScripts` o comando que cria os mocks baseado no código stencil.
+
+A construção dessas soluções podem ser conferidas nesse [pull request](https://github.com/rafaelapaula/the-movie-database/pull/2)
